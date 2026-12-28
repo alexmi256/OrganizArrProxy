@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling>=1.27"]
+requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
@@ -28,15 +28,15 @@ classifiers = [
 ]
 dependencies = [
   "aiosqlite>=0.20,<1",
-  "httpx>=0.28,<1",
-  "prometheus-client>=0.21,<1",
-  "pydantic>=2.10,<3",
-  "pydantic-settings>=2.7,<3",
-  "rich>=13.9,<15",
-  "starlette>=0.41,<1",
-  "structlog>=24.4,<26",
-  "typer>=0.15,<1",
-  "uvicorn[standard]>=0.32,<1",
+  "httpx>=0.29.0,<1",
+  "prometheus-client>=0.27.0,<1",
+  "pydantic>=2.14.4,<3",
+  "pydantic-settings>=2.16.4,<3",
+  "rich>=15.0.0,<16",
+  "starlette>=1.11.2,<2",
+  "structlog>=26.1.0,<27",
+  "typer>=0.29.5,<1",
+  "uvicorn[standard]>=0.58.0,<1",
 ]
 
 [project.urls]
@@ -50,13 +50,13 @@ seedpath = "seedpath.cli:main"
 
 [dependency-groups]
 dev = [
-  "mypy>=1.14,<2",
+  "mypy>=2.5.0,<3",
   "pip-audit>=2.7,<3",
   "pre-commit>=4,<5",
   "pytest>=8.3,<10",
-  "pytest-asyncio>=0.25,<2",
+  "pytest-asyncio>=1.5.0,<2",
   "pytest-cov>=6,<8",
-  "ruff>=0.9,<1",
+  "ruff>=0.17.8,<1",
 ]
 
 [tool.hatch.build.targets.sdist]
